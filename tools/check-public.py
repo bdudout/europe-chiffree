@@ -23,7 +23,7 @@ for file in root.rglob('*.html'):
  assert not re.search(r'/Users/|localhost:|https?://[^/]*\.chatgpt\.site|appgprj_|\{\{|<details|data-filter=',raw),file
  pages[file.resolve()]=p
 # 88 = pages FR/EN/JA + accueil de langue ; les langues ajoutées (it, es, de…) sont partielles et contrôlées à part.
-assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==94  # +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026)
+assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==100  # +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026)
 extra=sorted(d.name for d in root.iterdir() if d.is_dir() and d.name not in ('fr','en','ja','assets') and (d/'index.html').exists())
 for lang in extra:
  for f in (root/lang).glob('*.html'):
@@ -102,6 +102,16 @@ for file in root.rglob('*.html'):
   assert m.group(1) in RB,('Unauthorised Real Biblioteca image',file,m.group(1))
   assert RB[m.group(1)] in raw[m.end():m.end()+2000].split('</figure>',1)[0],('Real Biblioteca image without its mandatory credit line',file,m.group(1))
 assert not [f for f in root.rglob('*') if re.search(r'memoire|besancon|ms209|ms159',f.name,re.I) and f.suffix.lower() in {'.jpg','.jpeg','.png','.webp'}],'No Mémoire vive image in dist'
+# AD Charente-Maritime, fonds Boissiran 4 J 1524 (27 Nov 2026): photos taken by a volunteer, private until she AND the AD 17 agree; no image, crop or derivative.
+assert not [f for f in root.rglob('*') if re.search(r'boissiran|ad17|saintonge|poussard|cgaunis',f.as_posix(),re.I) and f.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.gif','.tif','.tiff','.pdf','.svg'}],'No AD 17 / Boissiran image in dist'
+for file in root.rglob('saintonge-1726.html'):
+ main=file.read_text().split('<main',1)[1].split('</main>',1)[0]
+ assert '<img' not in main and '<picture' not in main and 'Chaigneau' not in main,('Boissiran page: no image, volunteer not named',file)
+# Landesarchiv Saarland (Dr D. Schnur, 26 Nov 2026): images publishable with the credit line « Landesarchiv Saarland, Nassau-Saarbrücken II Nr. 4683, fol. … » next to each image.
+for file in root.rglob('*.html'):
+ raw=file.read_text()
+ for m in re.finditer(r'<img [^>]*src="[^"]*sarrebruck-1674/[^"]*"',raw):
+  assert 'Landesarchiv Saarland, Nassau-Saarbrücken II Nr. 4683, fol.' in raw[m.end():m.end()+1500].split('</figure>',1)[0],('Landesarchiv Saarland image without its credit line',file)
 # DECODE terms (29 Oct 2026): images for private research only, never republished; readings from a DECODE record cite DECODE.
 import hashlib
 reg=Path(__file__).resolve().parent/'decode-images.sha256'
