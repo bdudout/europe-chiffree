@@ -23,7 +23,7 @@ for file in root.rglob('*.html'):
  assert not re.search(r'/Users/|localhost:|https?://[^/]*\.chatgpt\.site|appgprj_|\{\{|<details|data-filter=',raw),file
  pages[file.resolve()]=p
 # 88 = pages FR/EN/JA + accueil de langue ; les langues ajoutées (it, es, de…) sont partielles et contrôlées à part.
-assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==107  # +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026)
+assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==109  # +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026) ; +2 : darmstadt-1865 (FR, EN ; DE à part ; 30/11/2026)
 extra=sorted(d.name for d in root.iterdir() if d.is_dir() and d.name not in ('fr','en','ja','assets') and (d/'index.html').exists())
 for lang in extra:
  for f in (root/lang).glob('*.html'):
@@ -107,6 +107,11 @@ assert not [f for f in root.rglob('*') if re.search(r'boissiran|ad17|saintonge|p
 for file in root.rglob('saintonge-1726.html'):
  main=file.read_text().split('<main',1)[1].split('</main>',1)[0]
  assert '<img' not in main and '<picture' not in main and 'Chaigneau' not in main,('Boissiran page: no image, volunteer not named',file)
+# Stadtarchiv Darmstadt 45/57 Nr. 23 (30 Nov 2026): photos by Werner Neidhardt (HfV), use for this item NOT confirmed; no image, crop, thumbnail or derivative.
+assert not [f for f in root.rglob('*') if re.search(r'darmstadt|becker|neidhardt|stadta|landsberg',f.as_posix(),re.I) and f.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.gif','.tif','.tiff','.pdf','.svg'}],'No Stadtarchiv Darmstadt image in dist'
+for file in root.rglob('darmstadt-1865.html'):
+ main=file.read_text().split('<main',1)[1].split('</main>',1)[0]
+ assert '<img' not in main and '<picture' not in main and '<svg' not in main,('Darmstadt 1865 page: no image',file)
 # Landesarchiv Saarland (Dr D. Schnur, 26 Nov 2026): images publishable with the credit line « Landesarchiv Saarland, Nassau-Saarbrücken II Nr. 4683, fol. … » next to each image.
 for file in root.rglob('*.html'):
  raw=file.read_text()
