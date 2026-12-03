@@ -23,7 +23,14 @@ for file in root.rglob('*.html'):
  assert not re.search(r'/Users/|localhost:|https?://[^/]*\.chatgpt\.site|appgprj_|\{\{|<details|data-filter=',raw),file
  pages[file.resolve()]=p
 # 88 = pages FR/EN/JA + accueil de langue ; les langues ajoutées (it, es, de…) sont partielles et contrôlées à part.
-assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==118  # (+1 : atlas FR, 03/12/2026) (+3 : rome-1546, courtin-1657, torgau-1632 FR, 03/12/2026) (+1 : sedan-1592 FR, 03/12/2026) +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026) ; +2 : darmstadt-1865 (FR, EN ; DE à part ; 30/11/2026)
+assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==121  # (+3 : suivi-volumes FR, EN, JA, 04/12/2026) (+1 : atlas FR, 03/12/2026) (+3 : rome-1546, courtin-1657, torgau-1632 FR, 03/12/2026) (+1 : sedan-1592 FR, 03/12/2026) +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026) ; +2 : darmstadt-1865 (FR, EN ; DE à part ; 30/11/2026)
+for _l in ('fr','en','de','es','it','pt','nl','da','sv','nb','ja'):
+ assert (root/_l/'suivi-volumes.html').exists(), 'Suivi des volumes manquant : '+_l
+ for _f in (root/_l).glob('*.html'):
+  _n=_f.read_text().split('</nav>',1)[0]
+  assert re.search(r'<a href="sources\.html"[^>]*>[^<]*</a><a href="suivi-volumes\.html"',_n), ('lien Suivi des volumes absent du menu À propos',_f)
+ _m=(root/_l/'suivi-volumes.html').read_text().split('<main',1)[1].split('</main>',1)[0]
+ assert not re.search(r'🔓|PR ?#|WAINUT|quarantaine|tokens',re.sub(r'<[^>]+>',' ',_m)), ('fuite interne dans suivi-volumes',_l)
 extra=sorted(d.name for d in root.iterdir() if d.is_dir() and d.name not in ('fr','en','ja','assets') and (d/'index.html').exists())
 for lang in extra:
  for f in (root/lang).glob('*.html'):
