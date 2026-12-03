@@ -11,7 +11,10 @@ Archives nationales d’outre-mer (Aix-en-Provence)	COL C2 92	18th c.		2026-12-0
 Archives nationales d’outre-mer (Aix-en-Provence)	COL C2 93	18th c.		2026-12-03	TAMIS v1.3	nothing flagged (not proof of absence)		
 Archivo General de Indias (Sevilla)	ESTADO, 86B, N.100	18th c.	215	2026-12-03	TAMIS v1.3	cipher found, already known	cyphersolver (Daniel Bourdeau)	https://pares.mcu.es/ParesBusquedas20/catalogo/description/67815
 Archivo General de Simancas	ESTADO, LEG, 12, 233	16th c.	8	2026-12-03	TAMIS v1.3	cipher found, already known	cyphersolver (Daniel Bourdeau)	https://pares.mcu.es/ParesBusquedas20/catalogo/description/13003786
+Archivo Histórico Nacional (Madrid)	ESTADO, 20, B	19th c.		2026-12-03	TAMIS v1.3	cipher found, already known	cyphersolver (Daniel Bourdeau)	https://pares.mcu.es/ParesBusquedas20/catalogo/description/2728864
+Bayerische Staatsbibliothek (München)	Clm 10373	17th c.	962	2026-12-03	TAMIS v1.3	cipher found, already known	cyphersolver, lead 2179 (Daniel Bourdeau)	https://www.digitale-sammlungen.de/view/bsb00116429
 Bayerische Staatsbibliothek (München)	Clm 10419	17th c.	305	2026-12-02	TAMIS v1.3	cipher found, already known	cyphersolver (Daniel Bourdeau)	https://www.digitale-sammlungen.de/view/bsb00116467
+Bayerische Staatsbibliothek (München)	Clm 10420	17th c.	591	2026-12-02	TAMIS v1.3	new cipher pieces found, now public	cyphersolver, lead 3980 (Daniel Bourdeau)	https://www.digitale-sammlungen.de/view/bsb00116468
 Bayerische Staatsbibliothek (München)	Clm 10421	17th c.	692	2026-12-03	TAMIS v1.3	nothing flagged (not proof of absence)		https://www.digitale-sammlungen.de/view/bsb00116469
 Bayerische Staatsbibliothek (München)	Clm 10422	17th c.	790	2026-12-03	TAMIS v1.3	nothing flagged (not proof of absence)		https://www.digitale-sammlungen.de/view/bsb00116470
 Bayerische Staatsbibliothek (München)	Clm 10423	17th c.	519	2026-12-02	TAMIS v1.3	nothing flagged (not proof of absence)		https://www.digitale-sammlungen.de/view/bsb00116471
@@ -31,6 +34,7 @@ Bibliothèque de Genève	Ms. fr. 165	15th c.	545	2026-12-02	TAMIS v1.2	nothing f
 Bibliothèque nationale de France	Clairambault 460	—	248	2026-12-03	TAMIS v1.3	cipher found, already known	cyphersolver (Daniel Bourdeau)	
 Bibliothèque nationale de France	Espagnol 132	—	288	2026-12-03	TAMIS v1.3	cipher found, already known	Satoshi Tomokiyo (Cryptiana) ; DECODE	
 Bibliothèque nationale de France	Français 2988	—	278	2026-12-03	TAMIS v1.3	cipher found, already known	DECODE	
+Bibliothèque nationale de France	Français 3641	16th c.	348	2026-12-03	TAMIS v1.3	cipher found, already known	cyphersolver (Daniel Bourdeau)	
 Bibliothèque nationale de France	Français 4698	—	192	2026-12-03	TAMIS v1.3	nothing flagged (not proof of absence)		
 Bibliothèque nationale de France	Français 4715	—	202	2026-12-03	TAMIS v1.3	cipher found, already known	cyphersolver (Daniel Bourdeau)	
 British Library (London)	Add MS 10303	—	37	2026-12-03	TAMIS v1.3	nothing flagged (not proof of absence)		
@@ -41,18 +45,31 @@ Herzog August Bibliothek (Wolfenbüttel)	Cod. Guelf. 123 Blank.	16th c.	122	2026
 Herzog August Bibliothek (Wolfenbüttel)	Cod. Guelf. 17.5 Aug. 4°	14th c.	288	2026-12-02	TAMIS v1.3	cipher found, already known	cyphersolver (Daniel Bourdeau)	https://diglib.hab.de/mss/17-5-aug-4f/
 Herzog August Bibliothek (Wolfenbüttel)	Cod. Guelf. 80.4 Aug. 8°	15th–16th c.	224	2026-12-02	TAMIS v1.2	cipher found, already known	cyphersolver (Daniel Bourdeau)	http://diglib.hab.de/mss/80-4-aug-8f/
 Rigsarkivet (København)	TKUA (unité 260612)	16th c.		2026-12-01	TAMIS v1	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=260612
+Rigsarkivet (København)	TKUA (unité 260790)	18th c.	1012	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=260790
 Rigsarkivet (København)	TKUA (unité 261292)	17th–18th c.	728	2026-12-02	TAMIS v1.3	known cipher missed by the scan	cyphersolver (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=261292
 Rigsarkivet (København)	TKUA (unité 261373)	17th c.	925	2026-12-02	TAMIS v1.3	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=261373
+Rigsarkivet (København)	TKUA (unité 261381)	17th c.	1261	2026-12-02	TAMIS v1.3	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=261381
 Rigsarkivet (København)	TKUA (unité 261385)	17th–18th c.	847	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=261385
 Rigsarkivet (København)	TKUA (unité 261473)	17th–18th c.	698	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=261473
 Rigsarkivet (København)	TKUA (unité 262114)	17th–18th c.	525	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262114
+Rigsarkivet (København)	TKUA (unité 262116)	18th c.	1002	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262116
+Rigsarkivet (København)	TKUA (unité 262118)	18th c.	777	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262118
+Rigsarkivet (København)	TKUA (unité 262119)	18th c.	432	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262119
+Rigsarkivet (København)	TKUA (unité 262128)	18th c.	970	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262128
 Rigsarkivet (København)	TKUA (unité 262146)	17th–18th c.	933	2026-12-02	TAMIS v1.3	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262146
 Rigsarkivet (København)	TKUA (unité 262147)	17th–18th c.	851	2026-12-02	TAMIS v1.3	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262147
+Rigsarkivet (København)	TKUA, Brandenburg-Preussen (unité 260783)	17th c.	656	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=260783
 Rigsarkivet (København)	TKUA, Frankrig (unité 261291)	17th c.	730	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=261291
 Rigsarkivet (København)	TKUA, Kejseren (unité 260652)	17th c.	922	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=260652
+Rigsarkivet (København)	TKUA, Nederlandene (unité 261380)	17th c.	700	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=261380
+Rigsarkivet (København)	TKUA, Nederlandene (unité 261383)	17th c.	930	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=261383
+Rigsarkivet (København)	TKUA, Nederlandene (unité 262113)	17th–18th c.	699	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262113
+Rigsarkivet (København)	TKUA, Nederlandene (unité 262199)	18th c.	834	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver, research (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262199
 Rigsarkivet (København)	TKUA, Polen B (unité 262319)	18th c.	964	2026-12-01	TAMIS v1.1	cipher found, already known	cyphersolver (Daniel Bourdeau)	https://www.sa.dk/ao-soegesider/da/billedviser?bsid=262319
 Rigsarkivet (København)	TKUA, Sverige (unité 261575)	17th c.	450	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		https://www.sa.dk/ao-soegesider/da/billedviser?bsid=261575
+Riksarkivet (Stockholm)	SE/RA/2105/I/A/11/14	17th c.	693	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	L’Europe chiffrée	
 Riksarkivet (Stockholm)	SE/RA/2105/I/A/11/15	17th c.	191	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		
+Riksarkivet (Stockholm)	SE/RA/2115/I/22/109	17th c.	448	2026-12-01	TAMIS v1.1	new cipher pieces found, now public	cyphersolver (Daniel Bourdeau)	
 Riksarkivet (Stockholm)	volume numérisé R0003216	17th–18th c.	511	2026-12-03	TAMIS v1.3	nothing flagged (not proof of absence)		
 Riksarkivet (Stockholm)	volume numérisé R0003222	17th c.	890	2026-12-02	TAMIS v1.3	nothing flagged (not proof of absence)		
 Riksarkivet (Stockholm)	volume numérisé R0003229	17th–18th c.	16	2026-12-03	TAMIS v1.3	nothing flagged (not proof of absence)		
@@ -69,6 +86,7 @@ Uppsala universitetsbibliotek (Alvin)	F 493	17th–18th c.	641	2026-12-01	TAMIS 
 Uppsala universitetsbibliotek (Alvin)	F 508	18th c.	1235	2026-12-02	TAMIS v1.2	cipher found, already known		
 Uppsala universitetsbibliotek (Alvin)	F 519	18th c.	460	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		
 Wellcome Collection (London)	MS.12	—	595	2026-12-02	TAMIS v1.3	nothing flagged (not proof of absence)		
+Wellcome Collection (London)	MS.309	16th c.	345	2026-12-02	TAMIS v1.2	new cipher pieces found, now public	cyphersolver (Daniel Bourdeau)	
 Wellcome Collection (London)	MS.6622	19th c.	567	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		
 Wellcome Collection (London)	MS.8575	17th c.	211	2026-12-01	TAMIS v1	nothing flagged (not proof of absence)		
 Wellcome Collection (London)	RAMC 508	19th c.	322	2026-12-02	TAMIS v1.2	nothing flagged (not proof of absence)		
