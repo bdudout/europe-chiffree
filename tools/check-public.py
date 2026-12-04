@@ -23,7 +23,7 @@ for file in root.rglob('*.html'):
  assert not re.search(r'/Users/|localhost:|https?://[^/]*\.chatgpt\.site|appgprj_|\{\{|<details|data-filter=',raw),file
  pages[file.resolve()]=p
 # 88 = pages FR/EN/JA + accueil de langue ; les langues ajoutées (it, es, de…) sont partielles et contrôlées à part.
-assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==121  # (+3 : suivi-volumes FR, EN, JA, 04/12/2026) (+1 : atlas FR, 03/12/2026) (+3 : rome-1546, courtin-1657, torgau-1632 FR, 03/12/2026) (+1 : sedan-1592 FR, 03/12/2026) +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026) ; +2 : darmstadt-1865 (FR, EN ; DE à part ; 30/11/2026)
+assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==124  # (+3 : traite-des-chiffres FR, EN, JA, 04/12/2026) (+3 : suivi-volumes FR, EN, JA, 04/12/2026) (+1 : atlas FR, 03/12/2026) (+3 : rome-1546, courtin-1657, torgau-1632 FR, 03/12/2026) (+1 : sedan-1592 FR, 03/12/2026) +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026) ; +2 : darmstadt-1865 (FR, EN ; DE à part ; 30/11/2026)
 for _l in ('fr','en','de','es','it','pt','nl','da','sv','nb','ja'):
  assert (root/_l/'suivi-volumes.html').exists(), 'Suivi des volumes manquant : '+_l
  for _f in (root/_l).glob('*.html'):
@@ -86,7 +86,7 @@ for lang in ['fr','en','ja']:
 # Gallica (4 Nov 2026): facsimiles kept under Gallica's non-commercial terms; every Gallica image carries « Source gallica.bnf.fr / BnF » next to it.
 for file in root.rglob('*.html'):
  raw=file.read_text()
- for m in re.finditer(r'<img [^>]*src="([^"]*(?:letter-3\d|f1[79]-l\d|key-112|sega-1593|raince-1526)[^"]*)"',raw):
+ for m in re.finditer(r'<img [^>]*src="([^"]*(?:letter-3\d|f1[79]-l\d|key-112|sega-1593|raince-1526|traite-des-chiffres)[^"]*)"',raw):
   assert 'gallica.bnf.fr / BnF' in raw[max(0,m.start()-1500):m.end()+1500],('Gallica image without « Source gallica.bnf.fr / BnF »',file,m.group(1))
 # ThULB / StA Altenburg (9 Nov 2026): Schönbergische Sammlung Nr. 85 under CC BY 3.0; every image carries the licence and source next to it.
 for file in root.rglob('*.html'):
