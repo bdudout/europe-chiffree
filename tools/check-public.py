@@ -23,9 +23,13 @@ for file in root.rglob('*.html'):
  assert not re.search(r'/Users/|localhost:|https?://[^/]*\.chatgpt\.site|appgprj_|\{\{|<details|data-filter=',raw),file
  pages[file.resolve()]=p
 # 88 = pages FR/EN/JA + accueil de langue ; les langues ajoutées (it, es, de…) sont partielles et contrôlées à part.
-assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==127  # (+3 : carillon-1758 FR, EN, JA, 07/12/2026) (+3 : traite-des-chiffres FR, EN, JA, 04/12/2026) (+3 : suivi-volumes FR, EN, JA, 04/12/2026) (+1 : atlas FR, 03/12/2026) (+3 : rome-1546, courtin-1657, torgau-1632 FR, 03/12/2026) (+1 : sedan-1592 FR, 03/12/2026) +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026) ; +2 : darmstadt-1865 (FR, EN ; DE à part ; 30/11/2026)
+assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==130  # (+3 : search FR, EN, JA, 07/12/2026) (+3 : carillon-1758 FR, EN, JA, 07/12/2026) (+3 : traite-des-chiffres FR, EN, JA, 04/12/2026) (+3 : suivi-volumes FR, EN, JA, 04/12/2026) (+1 : atlas FR, 03/12/2026) (+3 : rome-1546, courtin-1657, torgau-1632 FR, 03/12/2026) (+1 : sedan-1592 FR, 03/12/2026) +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026) ; +2 : darmstadt-1865 (FR, EN ; DE à part ; 30/11/2026)
 for _l in ('fr','en','de','es','it','pt','nl','da','sv','nb','ja'):
  assert (root/_l/'suivi-volumes.html').exists(), 'Suivi des volumes manquant : '+_l
+ # Recherche plein texte (07/12/2026) : page search.html, index léger et index du texte, champ dans l'en-tête de chaque page.
+ assert (root/_l/'search.html').exists() and (root/_l/'search-index.json').exists() and (root/_l/'search-body.json').exists(), 'Recherche manquante : '+_l
+ _si=json.loads((root/_l/'search-index.json').read_text());assert _si['lang']==_l and len(_si['e'])==len(json.loads((root/_l/'search-body.json').read_text())['b'])>50,('index de recherche',_l)
+ assert not re.search(r'/Users/|/private/|🔓',(root/_l/'search-index.json').read_text()+(root/_l/'search-body.json').read_text()),('fuite interne dans l\'index de recherche',_l)
  for _f in (root/_l).glob('*.html'):
   _n=_f.read_text().split('</nav>',1)[0]
   assert re.search(r'<a href="sources\.html"[^>]*>[^<]*</a><a href="suivi-volumes\.html"',_n), ('lien Suivi des volumes absent du menu À propos',_f)
