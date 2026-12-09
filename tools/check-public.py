@@ -23,7 +23,7 @@ for file in root.rglob('*.html'):
  assert not re.search(r'/Users/|localhost:|https?://[^/]*\.chatgpt\.site|appgprj_|\{\{|<details|data-filter=',raw),file
  pages[file.resolve()]=p
 # 88 = pages FR/EN/JA + accueil de langue ; les langues ajoutées (it, es, de…) sont partielles et contrôlées à part.
-assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==132  # (+2 : sienne-1500, sedan-1674 FR, 08/12/2026) (+3 : search FR, EN, JA, 07/12/2026) (+3 : carillon-1758 FR, EN, JA, 07/12/2026) (+3 : traite-des-chiffres FR, EN, JA, 04/12/2026) (+3 : suivi-volumes FR, EN, JA, 04/12/2026) (+1 : atlas FR, 03/12/2026) (+3 : rome-1546, courtin-1657, torgau-1632 FR, 03/12/2026) (+1 : sedan-1592 FR, 03/12/2026) +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026) ; +2 : darmstadt-1865 (FR, EN ; DE à part ; 30/11/2026)
+assert sum(1 for f in pages if f.parent.name in ('fr','en','ja'))+1==141  # (+9 : iskra-1902, nimegue-1677, leticia-1932 FR, EN, JA, 09/12/2026) (+2 : sienne-1500, sedan-1674 FR, 08/12/2026) (+3 : search FR, EN, JA, 07/12/2026) (+3 : carillon-1758 FR, EN, JA, 07/12/2026) (+3 : traite-des-chiffres FR, EN, JA, 04/12/2026) (+3 : suivi-volumes FR, EN, JA, 04/12/2026) (+1 : atlas FR, 03/12/2026) (+3 : rome-1546, courtin-1657, torgau-1632 FR, 03/12/2026) (+1 : sedan-1592 FR, 03/12/2026) +1 : heinsberg-1469 (FR) ; +2 : rome-1646 (FR, EN ; 23/11/2026) ; +3 : petkum-1665 (FR, EN, JA ; 25/11/2026) ; +1 : auschwitz-1944 (FR) ; +6 : saintonge-1726 et sarrebruck-1674 (FR, EN, JA ; 27/11/2026) ; +6 : ferrare-1529, delastelle-1893, taylor-1865 (FR, EN ; 29/11/2026) ; +2 : darmstadt-1865 (FR, EN ; DE à part ; 30/11/2026)
 for _l in ('fr','en','de','es','it','pt','nl','da','sv','nb','ja'):
  assert (root/_l/'suivi-volumes.html').exists(), 'Suivi des volumes manquant : '+_l
  # Recherche plein texte (07/12/2026) : page search.html, index léger et index du texte, champ dans l'en-tête de chaque page.
@@ -152,6 +152,16 @@ for file in root.rglob('*.html'):
  raw=file.read_text()
  for m in re.finditer(r'<img [^>]*src="[^"]*sarrebruck-1674/[^"]*"',raw):
   assert 'Landesarchiv Saarland, Nassau-Saarbrücken II Nr. 4683, fol.' in raw[m.end():m.end()+1500].split('</figure>',1)[0],('Landesarchiv Saarland image without its credit line',file)
+# Iskra 1902 and Leticia 1932 (9 Dec 2026): no archive image (printed edition; AGN Colombia images carry no licence, private).
+for file in [*root.rglob('iskra-1902.html'),*root.rglob('leticia-1932.html')]:
+ main=file.read_text().split('<main',1)[1].split('</main>',1)[0]
+ assert '<img' not in main and '<picture' not in main,('Iskra/Leticia page: no image',file)
+assert not [f for f in root.rglob('*') if re.search(r'leticia|dataviva|garv|iskra',f.relative_to(root).as_posix(),re.I) and f.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.gif','.tif','.tiff','.pdf','.svg'}],'No AGN/Iskra image in dist'
+# Riksarkivet SE/RA/25.3/4/II/7/B (9 Dec 2026): reproduction ordered by Brice Dudout, pre-1910 holding, publishable with the archive named; every image carries « Riksarkivet (Suède), SE/RA/25.3/4/II/7/B » (FR) or the same reference next to it.
+for file in root.rglob('*.html'):
+ raw=file.read_text()
+ for m in re.finditer(r'<img [^>]*src="[^"]*nimegue-1677/[^"]*"',raw):
+  assert 'SE/RA/25.3/4/II/7/B' in raw[m.end():m.end()+1500].split('</figure>',1)[0] and 'Riksarkivet' in raw[m.end():m.end()+1500].split('</figure>',1)[0],('Riksarkivet image without its reference',file)
 # DECODE terms (29 Oct 2026): images for private research only, never republished; readings from a DECODE record cite DECODE.
 import hashlib
 reg=Path(__file__).resolve().parent/'decode-images.sha256'
