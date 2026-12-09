@@ -118,11 +118,19 @@ assert not [f for f in root.rglob('*') if re.search(r'boissiran|ad17|saintonge|p
 for file in root.rglob('saintonge-1726.html'):
  main=file.read_text().split('<main',1)[1].split('</main>',1)[0]
  assert '<img' not in main and '<picture' not in main and 'Chaigneau' not in main,('Boissiran page: no image, volunteer not named',file)
-# Stadtarchiv Darmstadt 45/57 Nr. 23 (30 Nov 2026): photos by Werner Neidhardt (HfV), use for this item NOT confirmed; no image, crop, thumbnail or derivative.
-assert not [f for f in root.rglob('*') if re.search(r'darmstadt|becker|neidhardt|stadta|landsberg',f.as_posix(),re.I) and f.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.gif','.tif','.tiff','.pdf','.svg'}],'No Stadtarchiv Darmstadt image in dist'
+# Stadtarchiv Darmstadt 45/57 Nr. 23 (30 Nov 2026): photos by Werner Neidhardt (HfV). On 9 Dec 2026 he allowed their use with the credit line below and Brice approved ONE photo (the right-hand page).
+# Nominal whitelist: only that file, and in darmstadt-1865.html only that <img>, with the exact credit line; any other darmstadt/becker/neidhardt/stadta/landsberg image fails.
+_darm_ok={'assets/img/darmstadt-1865/statuts-page-droite.jpg'}
+_darm_credit='Stadtarchiv Darmstadt, 45/57 (Landsberg) Nr. 23, Aufnahme Werner Neidhardt (HfV)'
+assert not [f for f in root.rglob('*') if re.search(r'darmstadt|becker|neidhardt|stadta|landsberg',f.relative_to(root).as_posix(),re.I) and f.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.gif','.tif','.tiff','.pdf','.svg'} and f.relative_to(root).as_posix() not in _darm_ok],'No Stadtarchiv Darmstadt image in dist except the whitelisted photo'
 for file in root.rglob('darmstadt-1865.html'):
  main=file.read_text().split('<main',1)[1].split('</main>',1)[0]
- assert '<img' not in main and '<picture' not in main and '<svg' not in main,('Darmstadt 1865 page: no image',file)
+ assert '<picture' not in main and '<svg' not in main,('Darmstadt 1865 page: no picture/svg',file)
+ _imgs=re.findall(r'<img\b[^>]*>',main)
+ assert len(_imgs)<=1 and all('src="../assets/img/darmstadt-1865/statuts-page-droite.jpg"' in i for i in _imgs),('Darmstadt 1865 page: only the whitelisted photo',file)
+ if _imgs:assert re.search(r'<figcaption>[^<]*(?:<i>[^<]*</i>[^<]*)*'+re.escape(_darm_credit),main),('Darmstadt 1865 page: credit line missing',file)
+for file in root.rglob('*.html'):
+ if file.name!='darmstadt-1865.html':assert 'darmstadt-1865/statuts-page-droite.jpg' not in file.read_text(),('Darmstadt photo used outside its article',file)
 # Vercors 1944 (2 Dec 2026): SHD sheets shown by the Musée de la résistance en ligne, rights reserved; no image, crop or derivative.
 assert not [f for f in root.rglob('*') if re.search(r'vercors|lombard|museedelaresistance|album_photo|4081|4082',f.relative_to(root).as_posix(),re.I) and f.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.gif','.tif','.tiff','.pdf','.svg'}],'No SHD / Vercors image in dist'
 for file in root.rglob('vercors-1944.html'):
