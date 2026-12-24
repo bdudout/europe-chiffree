@@ -4324,7 +4324,12 @@
    ],
    "liens": [],
    "fac_simile": null,
-   "revisions": [],
+   "revisions": [
+    {
+     "date": "2026-12-03",
+     "type": "mise_en_ligne"
+    }
+   ],
    "cote": null,
    "etat_lecture": null,
    "titres": {
