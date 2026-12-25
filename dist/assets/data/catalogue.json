@@ -3644,6 +3644,56 @@
    }
   },
   {
+   "id": "dossier:berlin-1687",
+   "type": "dossier",
+   "annee_debut": 1687,
+   "annee_fin": 1687,
+   "pays_actuel_ecriture": "DE",
+   "procedes": [
+    "homophones",
+    "poly"
+   ],
+   "langues_passages": [
+    "nl"
+   ],
+   "liens": [],
+   "fac_simile": null,
+   "revisions": [
+    {
+     "date": "2026-12-25",
+     "type": "mise_en_ligne"
+    }
+   ],
+   "cote": null,
+   "etat_lecture": null,
+   "titres": {
+    "fr": "Berlin, 1687 : un propos de l’électeur, mis en chiffres",
+    "en": "Berlin, 1687: a remark by the Elector, put into cipher",
+    "de": "Berlin, 1687: eine Äußerung des Kurfürsten, in Chiffre gesetzt",
+    "es": "Berlín, 1687: unas palabras del elector, puestas en cifra",
+    "it": "Berlino, 1687: parole dell’elettore, messe in cifra",
+    "nl": "Berlijn, 1687: een uitspraak van de keurvorst, in cijferschrift gezet",
+    "pt": "Berlim, 1687: palavras do eleitor, postas em cifra",
+    "da": "Berlin, 1687: en udtalelse af kurfyrsten, sat i chiffer",
+    "nb": "Berlin, 1687: en uttalelse fra kurfyrsten, satt i chiffer",
+    "sv": "Berlin, 1687: ett yttrande av kurfursten, satt i chiffer",
+    "ja": "ベルリン、1687年：暗号にされた選帝侯の発言"
+   },
+   "url": {
+    "fr": "https://bdudout.github.io/europe-chiffree/fr/berlin-1687.html",
+    "en": "https://bdudout.github.io/europe-chiffree/en/berlin-1687.html",
+    "de": "https://bdudout.github.io/europe-chiffree/de/berlin-1687.html",
+    "es": "https://bdudout.github.io/europe-chiffree/es/berlin-1687.html",
+    "it": "https://bdudout.github.io/europe-chiffree/it/berlin-1687.html",
+    "nl": "https://bdudout.github.io/europe-chiffree/nl/berlin-1687.html",
+    "pt": "https://bdudout.github.io/europe-chiffree/pt/berlin-1687.html",
+    "da": "https://bdudout.github.io/europe-chiffree/da/berlin-1687.html",
+    "nb": "https://bdudout.github.io/europe-chiffree/nb/berlin-1687.html",
+    "sv": "https://bdudout.github.io/europe-chiffree/sv/berlin-1687.html",
+    "ja": "https://bdudout.github.io/europe-chiffree/ja/berlin-1687.html"
+   }
+  },
+  {
    "id": "fiche:stade-1710",
    "type": "fiche",
    "annee_debut": 1710,
@@ -4765,6 +4815,56 @@
     "nb": "https://bdudout.github.io/europe-chiffree/nb/documents.html#batavia-1800",
     "sv": "https://bdudout.github.io/europe-chiffree/sv/documents.html#batavia-1800",
     "ja": "https://bdudout.github.io/europe-chiffree/ja/documents.html#batavia-1800"
+   }
+  },
+  {
+   "id": "dossier:paris-1801",
+   "type": "dossier",
+   "annee_debut": 1801,
+   "annee_fin": 1801,
+   "pays_actuel_ecriture": "FR",
+   "procedes": [
+    "homophones",
+    "nomenclateur"
+   ],
+   "langues_passages": [
+    "fr"
+   ],
+   "liens": [],
+   "fac_simile": null,
+   "revisions": [
+    {
+     "date": "2026-12-25",
+     "type": "mise_en_ligne"
+    }
+   ],
+   "cote": null,
+   "etat_lecture": null,
+   "titres": {
+    "fr": "Paris, 1801 : Talleyrand et la constitution du Wurtemberg",
+    "en": "Paris, 1801: Talleyrand and the constitution of Württemberg",
+    "de": "Paris, 1801: Talleyrand und die württembergische Verfassung",
+    "es": "París, 1801: Talleyrand y la constitución de Wurtemberg",
+    "it": "Parigi, 1801: Talleyrand e la costituzione del Württemberg",
+    "nl": "Parijs, 1801: Talleyrand en de grondwet van Württemberg",
+    "pt": "Paris, 1801: Talleyrand e a constituição de Vurtemberga",
+    "da": "Paris, 1801: Talleyrand og Württembergs forfatning",
+    "nb": "Paris, 1801: Talleyrand og forfatningen i Württemberg",
+    "sv": "Paris, 1801: Talleyrand och Württembergs författning",
+    "ja": "パリ、1801年：タレーランとヴュルテンベルクの憲法"
+   },
+   "url": {
+    "fr": "https://bdudout.github.io/europe-chiffree/fr/paris-1801.html",
+    "en": "https://bdudout.github.io/europe-chiffree/en/paris-1801.html",
+    "de": "https://bdudout.github.io/europe-chiffree/de/paris-1801.html",
+    "es": "https://bdudout.github.io/europe-chiffree/es/paris-1801.html",
+    "it": "https://bdudout.github.io/europe-chiffree/it/paris-1801.html",
+    "nl": "https://bdudout.github.io/europe-chiffree/nl/paris-1801.html",
+    "pt": "https://bdudout.github.io/europe-chiffree/pt/paris-1801.html",
+    "da": "https://bdudout.github.io/europe-chiffree/da/paris-1801.html",
+    "nb": "https://bdudout.github.io/europe-chiffree/nb/paris-1801.html",
+    "sv": "https://bdudout.github.io/europe-chiffree/sv/paris-1801.html",
+    "ja": "https://bdudout.github.io/europe-chiffree/ja/paris-1801.html"
    }
   },
   {
