@@ -5864,6 +5864,55 @@
    }
   },
   {
+   "id": "dossier:orizaba-1910",
+   "type": "dossier",
+   "annee_debut": 1910,
+   "annee_fin": 1910,
+   "pays_actuel_ecriture": "MX",
+   "procedes": [
+    "homophones"
+   ],
+   "langues_passages": [
+    "es"
+   ],
+   "liens": [],
+   "fac_simile": null,
+   "revisions": [
+    {
+     "date": "2026-12-30",
+     "type": "mise_en_ligne"
+    }
+   ],
+   "cote": null,
+   "etat_lecture": null,
+   "titres": {
+    "fr": "Orizaba, 1910 : la table des télégrammes entre Porfirio Díaz et le chef politique d’Orizaba",
+    "en": "Orizaba, 1910: the table of the telegrams between Porfirio Díaz and the political chief of Orizaba",
+    "de": "Orizaba, 1910: die Tabelle der Telegramme zwischen Porfirio Díaz und dem politischen Chef von Orizaba",
+    "es": "Orizaba, 1910: la tabla de los telegramas entre Porfirio Díaz y el jefe político de Orizaba",
+    "it": "Orizaba, 1910: la tabella dei telegrammi tra Porfirio Díaz e il capo politico di Orizaba",
+    "nl": "Orizaba, 1910: de tabel van de telegrammen tussen Porfirio Díaz en de politiek chef van Orizaba",
+    "pt": "Orizaba, 1910: a tabela dos telegramas entre Porfirio Díaz e o chefe político de Orizaba",
+    "da": "Orizaba, 1910: tabellen til telegrammerne mellem Porfirio Díaz og den politiske chef i Orizaba",
+    "nb": "Orizaba, 1910: tabellen til telegrammene mellom Porfirio Díaz og den politiske sjefen i Orizaba",
+    "sv": "Orizaba, 1910: tabellen till telegrammen mellan Porfirio Díaz och den politiske chefen i Orizaba",
+    "ja": "オリサバ、1910年：ポルフィリオ・ディアスとオリサバの政治長官が交わした電報の表"
+   },
+   "url": {
+    "fr": "https://bdudout.github.io/europe-chiffree/fr/orizaba-1910.html",
+    "en": "https://bdudout.github.io/europe-chiffree/en/orizaba-1910.html",
+    "de": "https://bdudout.github.io/europe-chiffree/de/orizaba-1910.html",
+    "es": "https://bdudout.github.io/europe-chiffree/es/orizaba-1910.html",
+    "it": "https://bdudout.github.io/europe-chiffree/it/orizaba-1910.html",
+    "nl": "https://bdudout.github.io/europe-chiffree/nl/orizaba-1910.html",
+    "pt": "https://bdudout.github.io/europe-chiffree/pt/orizaba-1910.html",
+    "da": "https://bdudout.github.io/europe-chiffree/da/orizaba-1910.html",
+    "nb": "https://bdudout.github.io/europe-chiffree/nb/orizaba-1910.html",
+    "sv": "https://bdudout.github.io/europe-chiffree/sv/orizaba-1910.html",
+    "ja": "https://bdudout.github.io/europe-chiffree/ja/orizaba-1910.html"
+   }
+  },
+  {
    "id": "fiche:mccarty-1911",
    "type": "fiche",
    "annee_debut": 1911,
