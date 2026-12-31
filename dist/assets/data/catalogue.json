@@ -6087,6 +6087,55 @@
    }
   },
   {
+   "id": "dossier:guomindang-1926",
+   "type": "dossier",
+   "annee_debut": 1926,
+   "annee_fin": 1927,
+   "pays_actuel_ecriture": "CN",
+   "procedes": [
+    "livre"
+   ],
+   "langues_passages": [
+    "zh"
+   ],
+   "liens": [],
+   "fac_simile": null,
+   "revisions": [
+    {
+     "date": "2026-12-31",
+     "type": "mise_en_ligne"
+    }
+   ],
+   "cote": null,
+   "etat_lecture": null,
+   "titres": {
+    "fr": "Un caractère, six nombres : les codes télégraphiques du Guomindang, 1926-1927",
+    "en": "One character, six numbers: the telegraph codes of the Guomindang, 1926-1927",
+    "de": "Ein Schriftzeichen, sechs Zahlen: die Telegrafencodes der Guomindang, 1926-1927",
+    "es": "Un carácter, seis números: los códigos telegráficos del Guomindang, 1926-1927",
+    "it": "Un carattere, sei numeri: i codici telegrafici del Guomindang, 1926-1927",
+    "nl": "Eén karakter, zes getallen: de telegraafcodes van de Guomindang, 1926-1927",
+    "pt": "Um caráter, seis números: os códigos telegráficos do Guomindang, 1926-1927",
+    "da": "Ét skrifttegn, seks tal: Guomindangs telegrafkoder, 1926-1927",
+    "nb": "Ett skrifttegn, seks tall: Guomindangs telegrafkoder, 1926-1927",
+    "sv": "Ett skrivtecken, sex tal: Guomindangs telegrafkoder, 1926-1927",
+    "ja": "一つの文字、六つの数：国民党の電報暗号、1926-1927年"
+   },
+   "url": {
+    "fr": "https://bdudout.github.io/europe-chiffree/fr/guomindang-1926.html",
+    "en": "https://bdudout.github.io/europe-chiffree/en/guomindang-1926.html",
+    "de": "https://bdudout.github.io/europe-chiffree/de/guomindang-1926.html",
+    "es": "https://bdudout.github.io/europe-chiffree/es/guomindang-1926.html",
+    "it": "https://bdudout.github.io/europe-chiffree/it/guomindang-1926.html",
+    "nl": "https://bdudout.github.io/europe-chiffree/nl/guomindang-1926.html",
+    "pt": "https://bdudout.github.io/europe-chiffree/pt/guomindang-1926.html",
+    "da": "https://bdudout.github.io/europe-chiffree/da/guomindang-1926.html",
+    "nb": "https://bdudout.github.io/europe-chiffree/nb/guomindang-1926.html",
+    "sv": "https://bdudout.github.io/europe-chiffree/sv/guomindang-1926.html",
+    "ja": "https://bdudout.github.io/europe-chiffree/ja/guomindang-1926.html"
+   }
+  },
+  {
    "id": "fiche:nankin-1930",
    "type": "fiche",
    "annee_debut": 1930,
